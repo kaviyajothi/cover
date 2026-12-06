@@ -133,7 +133,8 @@ Publish the website in the LocalHost.
 '''
 
 ## OUTPUT:
-<img width="1908" height="966" alt="image" src="https://github.com/user-attachments/assets/b73b102c-8491-4276-93f7-eba606af0650" />
+<img width="1913" height="952" alt="image" src="https://github.com/user-attachments/assets/a4fba882-187d-4451-8a30-9406e35bf7fb" />
+
 
 
 
